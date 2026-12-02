@@ -10,13 +10,16 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+    <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script defer src="js/contact-kaart.js"></script>
 </head>
 <body class="text-gray-100">
     <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute z-50 top-2 left-2 bg-blue-700 text-white p-2 rounded-lg font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400">Ga naar contact</a>        
 
     <div class="max-w-6xl mx-auto px-4">
-    <header class="flex flex-col sm:flex-row flex-wrap justify-between items-center gap-4 py-4 border-b border-gray-200">
-        <div>
+   <header class="bg-[url(../assets/images/hp-sfeerbeeld.png)] bg-cover bg-[position:center_35%] rounded-lg bg-gray-500 bg-blend-multiply flex flex-col sm:flex-row flex-wrap justify-between items-center p-4 gap-4 mt-2 border">
+        <div class="flex items-center gap-2">
         <input type="checkbox" id="menu-knop" class="peer sr-only">
         <label for="menu-knop" class="inline-flex items-center justify-center p-2 border border-gray-700 rounded-lg cursor-pointer my-2 hover:bg-gray-700 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-blue-400">
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-10" aria-hidden="true"> 
@@ -24,8 +27,8 @@
             </svg>
         </label>
         <nav class="hidden peer-checked:block w-full mt-3 md:w-auto">
-            <ul class="flex flex-col gap-4 md:gap-1">
-                <li><a href="index.html" class="block px-3 py-1 rounded-lg hover:bg-gray-700">Home</a></li>
+            <ul class="flex flex-row flex-wrap gap-4 md:gap-1">
+                <li><a href="index.html" class="block px-3 py-2 rounded-lg hover:bg-gray-700">Home</a></li>
                 <li><a href="portfolio.html" class="block px-3 py-2 rounded-lg hover:bg-gray-700">Portfolio</a></li>
                 <li><a href="project.html" class="block px-3 py-2 rounded-lg hover:bg-gray-700">Project</a></li>
                 <li><a href="contact.html" aria-current="page" class="block px-3 py-2 rounded-lg hover:bg-gray-700">Contact</a></li>
@@ -69,7 +72,7 @@
 
                 <div class="md:col-span-2 flex items-center gap-2">
                     <input type="checkbox" id="toestemming" name="toestemming" required value="ja" class="size-5 accent-blue-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
-                    <label for="toestemming">ik ga akkoord dat Micha mijn bericht leest <span aria-hidden="true" class="text-red-700">*</span></label>
+                    <label for="toestemming">ik ga akkoord dat Micha mijn gegevens enkel om te antwoorden.<span aria-hidden="true" class="text-red-700">*</span></label>
                 </div>
 
                 <div class="md:col-span-2">
@@ -84,9 +87,10 @@
             <aside class="border rounded-lg p-6">
                 <div>
                 <img src="assets/images/micha_geknipt.png" alt="Profielfoto Micha" width="1200" height="800" class="size-60 object-cover rounded-lg">
-                <h2 class="text-lg font-bold mb-2">Momenteel aan het leren</h2>
-                <p class="text-sm">Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur suscipit hic commodi? Aliquam explicabo sit, officia pariatur modi beatae omnis quibusdam recusandae. Nobis tempora temporibus nisi quaerat ipsum totam ad, maxime accusamus mollitia fugit hic possimus ea libero corporis distinctio ratione laudantium eligendi animi, officiis illum eius. Eveniet, velit distinctio.</p>
+                <h2 class="text-lg font-bold mb-2">waar ben ik?</h2>
+                <div id="kaart" class="relative z-0 mt-4 h-80 rounded-lg"></div>
                 </div>
+                
             </aside>
 
     </div>
