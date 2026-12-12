@@ -1,39 +1,34 @@
-const melding = document.querySelector("#melding");
-const lijst = document.querySelector("#projecten");
-const sjabloon = document.querySelector("#sjabloon-project");
-
+const melding = document.getElementById("melding");
+const lijst = document.getElementById("lijst");
+const sjabloon = document.getElementById("sjabloon");
 fetch("json/projecten.json")
-    .then(function (response) {
-        if (!response.ok) {
-            throw new Error("HTTP-fout " + response.status);
+    .then(response => {
+        if (response.ok) {
+            return response.json();
+        } else {
+            return Promise.reject(response.status);
         }
-        return response.json();
     })
-    .then(function (data) {
-        const projecten = data.projecten;
-
+    .then(projecten => {
         if (projecten.length === 0) {
-            melding.textContent = "Er staan nog geen projecten online.";
+            melding.textContent = "Er zijn nog geen projecten. Kom later nog eens terug.";
             return;
         }
-
+        melding.textContent = "";
         for (const project of projecten) {
             const kaartje = sjabloon.content.cloneNode(true);
-
             const afbeelding = kaartje.querySelector('[data-veld="afbeelding"]');
             afbeelding.src = project.afbeelding;
             afbeelding.alt = project.alt;
-
             kaartje.querySelector('[data-veld="titel"]').textContent = project.titel;
             kaartje.querySelector('[data-veld="samenvatting"]').textContent = project.samenvatting;
-            kaartje.querySelector('[data-veld="link"]').href = project.link;
-
+            const link = kaartje.querySelector('[data-veld="link"]');
+            link.href = project.link;
+            link.textContent = "Meer info";
             lijst.append(kaartje);
         }
-
-        melding.textContent = "";
     })
-    .catch(function (fout) {
-        melding.textContent = "De projecten konden niet geladen worden. Probeer het later opnieuw.";
-        console.error(fout);
+    .catch(fout => {
+        melding.textContent = "De projecten konden niet worden geladen. Probeer het later opnieuw.";
+        console.error("Fout bij het ophalen: " + fout);
     });

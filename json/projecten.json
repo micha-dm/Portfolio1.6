@@ -1,46 +1,44 @@
-{
-    "projecten": [
-        {
-            "titel": "Project 1",
-            "samenvatting": "De nieuwste projecten komen weldra online.",
-            "afbeelding": "assets/images/placeholder.png",
-            "alt": "Afbeelding met de tekst binnenkort",
-            "link": "project-1.html"
-        },
-        {
-            "titel": "Project 2",
-            "samenvatting": "De nieuwste projecten komen weldra online.",
-            "afbeelding": "assets/images/placeholder.png",
-            "alt": "Afbeelding met de tekst binnenkort",
-            "link": "project-2.html"
-        },
-        {
-            "titel": "Project 3",
-            "samenvatting": "De nieuwste projecten komen weldra online.",
-            "afbeelding": "assets/images/placeholder.png",
-            "alt": "Afbeelding met de tekst binnenkort",
-            "link": "project-3.html"
-        },
-        {
-            "titel": "Project 4",
-            "samenvatting": "De nieuwste projecten komen weldra online.",
-            "afbeelding": "assets/images/placeholder.png",
-            "alt": "Afbeelding met de tekst binnenkort",
-            "link": "project-4.html"
-        },
-        {
-            "titel": "Project 5",
-            "samenvatting": "De nieuwste projecten komen weldra online.",
-            "afbeelding": "assets/images/placeholder.png",
-            "alt": "Afbeelding met de tekst binnenkort",
-            "link": "project-5.html"
-        },
-        {
-            "titel": "Project 6",
-            "samenvatting": "De nieuwste projecten komen weldra online.",
-            "afbeelding": "assets/images/placeholder.png",
-            "alt": "Afbeelding met de tekst binnenkort",
-            "link": "project-6.html"
-        }
-    ]
-}
+[
+    {
+           "titel": "Project 1",
+        "samenvatting": "De nieuwste projecten komen weldra online.",
+        "afbeelding": "assets/images/coming-soon.webp",
+        "alt": "Nog geen afbeelding voor dit project",
+        "link": "project-1.html"
+    },
+    {
+           "titel": "Project 2",
+        "samenvatting": "De nieuwste projecten komen weldra online.",
+        "afbeelding": "assets/images/coming-soon.webp",
+        "alt": "Nog geen afbeelding voor dit project",
+        "link": "project-2.html"
+    },
+    {
+           "titel": "Project 3",
+        "samenvatting": "De nieuwste projecten komen weldra online.",
+        "afbeelding": "assets/images/coming-soon.webp",
+        "alt": "Nog geen afbeelding voor dit project",
+        "link": "project-3.html"
+    },
+    {
+        "titel": "Project 4",
+        "samenvatting": "De nieuwste projecten komen weldra online.",
+        "afbeelding": "assets/images/coming-soon.webp",
+        "alt": "Nog geen afbeelding voor dit project",
+        "link": "project-4.html"
+    },
+    {
+        "titel": "Project 5",
+        "samenvatting": "De nieuwste projecten komen weldra online.",
+        "afbeelding": "assets/images/coming-soon.webp",
+        "alt": "Nog geen afbeelding voor dit project",
+        "link": "project-5.html"
+    },
+    {
+        "titel": "Project 6",
+        "samenvatting": "De nieuwste projecten komen weldra online.",
+        "afbeelding": "assets/images/coming-soon.webp",
+        "alt": "Nog geen afbeelding voor dit project",
+        "link": "project-6.html"
+    }
+]

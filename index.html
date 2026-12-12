@@ -5,35 +5,51 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Micha De Moey - Extra informatie over de student systeem- en netwerkbeheer</title>
     <meta name="description" content="Home van Micha De Moey lees meer over de student systeem- en netwerkbeheer aan AP Hogeschool.">
+    <link rel="icon" href="assets/images/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="assets/images/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <script defer src="js/dark-mode.js"></script>
 </head>
-<body class="text-gray-100">
+<body class="text-gray-900 dark:text-gray-100">
+
     <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute z-50 top-2 left-2 bg-blue-700 text-white p-2 rounded-lg font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400">Ga naar info over Micha</a>
 
     <div class="max-w-6xl mx-auto px-4">
-    <header class="bg-[url(../assets/images/hp-sfeerbeeld.png)] bg-cover bg-[position:center_35%] rounded-lg bg-gray-500 bg-blend-multiply flex flex-col sm:flex-row flex-wrap justify-between items-center p-4 gap-4 mt-2 border">
-         <div class="flex items-center gap-2">
+    <header class=" text-gray-100 bg-[url(../assets/images/hp-sfeerbeeld.webp)] bg-cover bg-[position:center_35%] rounded-lg bg-gray-500 bg-blend-multiply flex flex-col sm:flex-row flex-wrap justify-between items-center p-4 gap-4 mt-2 border">
+        <div class="flex items-center gap-2">
         <input type="checkbox" id="menu-knop" class="peer sr-only">
-        <label for="menu-knop" class="inline-flex items-center justify-center gap-4 p-2 border border-gray-700 rounded-lg cursor-pointer my-2 hover:bg-gray-700 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-blue-400">
+        <label for="menu-knop" class="inline-flex items-center justify-center p-2 border border-gray-700 rounded-lg cursor-pointer my-2 hover:bg-gray-700 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-blue-400">
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-10" aria-hidden="true"> 
                 <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/>
             </svg>
         </label>
-        <nav class="hidden peer-checked:block w-full mt-3 md:w-auto">
+        <nav aria-label="Hoofdmenu" class="hidden peer-checked:block w-full mt-3 md:w-auto">
             <ul class="flex flex-row flex-wrap gap-4 md:gap-1">
                 <li><a href="index.html" aria-current="page" class="block px-3 py-2 rounded-lg hover:bg-gray-700">Home</a></li>
-                <li><a href="portfolio.html" class="block px-3 py-2 rounded-lg hover:bg-gray-700">Portfolio</a></li>
-                <li><a href="project.html" class="block px-3 py-2 rounded-lg hover:bg-gray-700">Project</a></li>
+                <li class="group relative">
+                    <a href="portfolio.html"class="block px-3 py-2 rounded-lg hover:bg-gray-700">Portfolio</a>
+                    <ul class="absolute left-0 top-full z-10 hidden min-w-56 rounded-lg border border-gray-700 bg-[#333333] p-2 shadow-lg group-hover:block group-focus-within:block">
+                        <li><a href="project-1.html" class="block px-3 py-2 rounded-lg hover:bg-gray-700">Project 1</a></li>
+                        <li><a href="project-2.html" class="block px-3 py-2 rounded-lg hover:bg-gray-700">Project 2</a></li>
+                        <li><a href="project-3.html" class="block px-3 py-2 rounded-lg hover:bg-gray-700">Project 3</a></li>
+                        <li><a href="project-4.html" class="block px-3 py-2 rounded-lg hover:bg-gray-700">Project 4</a></li>
+                        <li><a href="project-5.html" class="block px-3 py-2 rounded-lg hover:bg-gray-700">Project 5</a></li>
+                        <li><a href="project-6.html" class="block px-3 py-2 rounded-lg hover:bg-gray-700">Project 6</a></li>
+                    </ul>
+                </li>
                 <li><a href="contact.html" class="block px-3 py-2 rounded-lg hover:bg-gray-700">Contact</a></li>
             </ul>
         </nav>
         </div>
+        <button type="button" id="modus-knop"
+                    class="rounded-lg bg-gray-200 px-4 py-1 text-sm text-gray-900 hover:bg-gray-300 dark:bg-gray-700 dark:text-gray-100 dark:hover:bg-gray-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Lichte modus</button>
         <div class="flex items-center gap-1">
-        <img src="assets/images/logo_Licht_transparant.png" alt="Logo Micha De Moey" width="60" height="60" class="size-30 object-contain">
+        <img src="assets/images/logo-Licht-transparant.webp" alt="Logo Micha De Moey" width="60" height="60" class="size-30 object-contain">
         <span class="text-4xl font-bold">Micha De Moey</span>
         </div>
     </header>
@@ -41,27 +57,31 @@
     <div class="grid grid-cols-1 md:grid-cols-3 gap-6 my-4">
     <main class="md:col-span-2">
                 <div class="mb-4">
-                    <h1 class="text-2xl md:text-4xl font-bold mb-2">Home</h1>
-                    <p>Wie ben ik waar kom ik vandaan kleine intro.</p>
+                    <h1 class="text-2xl md:text-4xl font-bold mb-2">Systeem & Netwerkbeheer</h1>
+                    <p>Wie ben ik waar kom ik vandaan een kleine intro.</p>
                 </div>
 
                 <section>
-
-                    <h2 class="text-lg font-bold mb-4">Info over mij</h2>
                     <article class="border p-4 rounded-lg mb-4">
-                        <h3 class="font-bold"></h3>
-                        <p>Ik ben een 24-jarige student uit Hoboken, momenteel in mijn eerste jaar van het graduaat Systeem- en Netwerkbeheer (SNB) aan de AP-Hogeschool. Ik heb een grote fascinatie voor IT-infrastructuur, netwerken en het oplossen van technische uitdagingen. Naast mijn studies ben ik graag sportief bezig en kun je mij in het weekend vaak terugvinden op de weg voor een mooie motor rit.</p>
+                        <h2 class="text-lg font-bold mb-4">Over mij</h2>
+                            <p>Mijn naam is Micha De Moey. Ik kom uit Hoboken en zit in mijn eerste jaar van het graduaat Systeem- en Netwerkbeheer aan AP Hogeschool in Antwerpen. Ik heb deze opleiding bewust gekozen. IT-infrastructuur en netwerken fascineren me al lang, net als alles wat achter de schermen gebeurt om systemen vlot en veilig te laten draaien. Voor ik aan deze opleiding begon, was ik militair bij de Landmacht. Die periode heeft me sterk gevormd. Ik leerde er gedisciplineerd en gestructureerd werken, kalm blijven onder druk en verantwoordelijkheid nemen. Vooral leerde ik er hoe belangrijk een goed team is, samen kom je verder dan alleen. Die ervaring neem ik vandaag mee in mijn studies en in alles wat ik doe.<p>
+                                <br>
+                            <h2 class="text-lg font-bold mb-4">Opleiding</h2>
+                                <p>In de eerste maanden van de opleiding heb ik al een stevige basis gelegd. Bij Besturingssystemen ontdekte ik wat er onder de motorkap van een systeem gebeurt. In Scripting intro zette ik mijn eerste stappen in programmeren, van logica uittekenen tot werkende scripts in Python. Bij Webtechnologie leerde ik met HTML en Tailwind een website bouwen, dit portfolio is daar het resultaat van. Wat ik in de les leer, blijft niet in de klas. Thuis heb ik mijn eigen homelab, een Ubuntu-server. Een server staat niet op zichzelf, een netwerk heeft pas zin door de diensten die erover lopen, en alles moet ook nog veilig blijven.</p>
+                                <br>
+                            <h2 class="text-lg font-bold mb-4">Mijn aanpak</h2>
+                            <p>Wat mij vooral aantrekt, is technische uitdagingen oplossen. Als iets niet werkt, wil ik begrijpen waarom, en ik rust pas wanneer het probleem echt opgelost is. Elke foutmelding is een aanwijzing, en elk probleem is een kans om iets bij te leren. Ik werk graag samen met anderen, want ook in IT kom je samen verder dan alleen. Naast mijn studies sport ik graag. Na mijn opleiding wil ik aan de slag als systeem- of netwerkbeheerder. Daar wil ik bijdragen aan stabiele en goed beveiligde IT-omgevingen. Tot dan blijf ik me verder verdiepen in Linux, netwerken en security, zowel in de klas als daarbuiten. Dit portfolio volgt die groei. Het bundelt de projecten, opdrachten en inzichten die ik tijdens de opleiding verzamel. Het is geen eindpunt, maar een logboek van een traject dat pas begonnen is.</p>
                     
                 </section>
             </main>
 
             <aside class="border rounded-lg p-6">
-                <div>
-                <img src="assets/images/micha_geknipt.png" alt="Profielfoto Micha" width="1200" height="800" class="size-60 object-cover rounded-lg">
-                <h2 class="text-lg font-bold mb-2">Momenteel aan het leren</h2>
-                <p class="text-sm">Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur suscipit hic commodi? Aliquam explicabo sit, officia pariatur modi beatae omnis quibusdam recusandae. Nobis tempora temporibus nisi quaerat ipsum totam ad, maxime accusamus mollitia fugit hic possimus ea libero corporis distinctio ratione laudantium eligendi animi, officiis illum eius. Eveniet, velit distinctio.</p>
-                </div>
+                <img src="assets/images/micha-geknipt.webp" alt="Profielfoto Micha" width="1200" height="800" class="size-60 object-cover rounded-lg">
+                <h2 class="text-lg font-bold mb-2">Waar ik dit semester mee bezig ben in de klas en daarbuiten</h2>
+                <p class="text-sm mb-6">Dit semester leer ik scripts schrijven in Python-powershell en logish redeneren in deze talen. Thuis beheer ik mijn eigen Ubuntu-server, waardoor ik steeds vlotter werk met Linux en de command line. Bij Besturingssystemen ontdek ik wat er onder de motorkap van een systeem gebeurt, en met HTML en Tailwind bouw ik deze website verder uit. Daarnaast verdiep ik me in security, zodat ik mijn eigen systemen veilig kan houden.</p>
+                <img src="assets/images/html-code.webp" alt="code van html" class="size-100 object-cover rounded-lg">
             </aside>
+
 
     </div>
     <footer>
@@ -71,8 +91,3 @@
     
 </body>
 </html>
-
-
-#h1 VAN HOME ZEER BELANKERIJK EEN TEKSYT MET 300 WOORDEN
-#GEBRUIK SFEERBEELDEN DAT T E MAKEN HEBBEN MET SYSTEEM BEHEERD OF NETWERK BEHEER
-

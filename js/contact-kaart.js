@@ -8,10 +8,10 @@ L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
 }).addTo(kaart);
 
 const logoIcoon = L.icon({
-    iconUrl: "assets/images/logo_Licht_transparant.png",
-    iconSize: [70, 70],
-    iconAnchor: [37, 70],
-    popupAnchor: [0, -50]
+    iconUrl: "assets/images/logo-marker.svg",
+    iconSize: [35, 35],
+    iconAnchor: [17, 17],
+    popupAnchor: [0, -17]
 });
 
 const hoboken = L.polygon([
