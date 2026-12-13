@@ -1,23 +1,23 @@
 [
     {
-           "titel": "Project 1",
-        "samenvatting": "De nieuwste projecten komen weldra online.",
-        "afbeelding": "assets/images/coming-soon.webp",
-        "alt": "Nog geen afbeelding voor dit project",
+        "titel": "Netwerk voor een kantoor (WebWiz)",
+        "samenvatting": "Gestructureerde bekabeling voor de 4de verdieping van een kantoor: 88 wandcontactdozen, 4 patchpanelen, 4 Cisco-switches en een 26U-rack.",
+        "afbeelding": "assets/images/packet-tracer-layout.webp",
+        "alt": "Plattegrond van de kantoorverdieping in Packet Tracer met switches, pc's en access points",
         "link": "project-1.html"
     },
     {
-           "titel": "Project 2",
-        "samenvatting": "De nieuwste projecten komen weldra online.",
-        "afbeelding": "assets/images/coming-soon.webp",
-        "alt": "Nog geen afbeelding voor dit project",
+        "titel": "Windows-serverbeheer met VMware",
+        "samenvatting": "Een virtueel bedrijfsnetwerk met een Windows Server als domain controller en DNS-server, en workstations in het domein.",
+        "afbeelding": "assets/images/Server-manager.webp",
+        "alt": "Server Manager op de Windows Server met de rollen AD DS en DNS",
         "link": "project-2.html"
     },
     {
-           "titel": "Project 3",
-        "samenvatting": "De nieuwste projecten komen weldra online.",
-        "afbeelding": "assets/images/coming-soon.webp",
-        "alt": "Nog geen afbeelding voor dit project",
+        "titel": "Home server met Ubuntu",
+        "samenvatting": "Mijn eigen server thuis voor cloudopslag met Nextcloud, gedeelde mappen via Samba en veilige toegang van buitenaf.",
+        "afbeelding": "assets/images/neoftech.webp",
+        "alt": "Nextcloud in de browser met een testmap op mijn Ubuntu-server",
         "link": "project-3.html"
     },
     {

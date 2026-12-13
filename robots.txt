@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://micha-demoey.netlify.app/sitemap.xml
